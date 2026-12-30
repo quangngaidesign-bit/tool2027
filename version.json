@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "url": "https://raw.githubusercontent.com/quangngaidesign-bit/tool2027/main/ban-phat-hanh/Tool2027-1.4.0.exe",
-  "sha256": "8584726b6881d780ee87ee373c749a214b6edd75cb47575fdd54a4071fa7aed1",
-  "notes": "• Mục mới \"Ổ C đầy - Chuyển Zalo\": báo đỏ khi ổ C sắp đầy, quét phần mềm/thư mục chiếm dung lượng.\n• Nút chuyển Zalo sang ổ D/E (giữ nguyên tin nhắn), có nút chuyển về ổ C.\n• Dọn rác nhanh, tắt ngủ đông, xóa Windows.old.",
+  "version": "1.5.0",
+  "url": "https://raw.githubusercontent.com/quangngaidesign-bit/tool2027/main/ban-phat-hanh/Tool2027-1.5.0.exe",
+  "sha256": "45126f239fa22506e484d47ad2dd9e07cc807dab8989cdb0a9b339def322a189",
+  "notes": "• Sửa Menu chuột phải kiểu Win 10 trên Win 11 bản mới (sau bản vá 11/2026).\n• Mới: Cài máy mới 1-Click (gói phần mềm + thiết lập Windows).\n• Mới: Sao lưu máy 1-Click (dữ liệu, Zalo, trình duyệt, WiFi, Driver) và khôi phục 1-Click.\n• Mới: Dọn ảnh/video cũ của Zalo, giữ nguyên tin nhắn.",
   "mandatory": false
 }
