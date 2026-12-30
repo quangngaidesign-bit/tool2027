@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
-  "url": "https://raw.githubusercontent.com/quangngaidesign-bit/tool2027/main/ban-phat-hanh/Tool2027-1.3.0.exe",
-  "sha256": "072ffeff6f130b369d0fe8a2672ca010b2e9e2501bd71ce6ed9e3ed3d4473ff5",
-  "notes": "• Thiết lập Windows: thêm mục Biểu tượng màn hình chính (This PC, User, Network, Thùng rác, Control Panel).\n• Dùng được cả khi Windows chưa kích hoạt, có nút Hiện tất cả 1-Click.",
+  "version": "1.4.0",
+  "url": "https://raw.githubusercontent.com/quangngaidesign-bit/tool2027/main/ban-phat-hanh/Tool2027-1.4.0.exe",
+  "sha256": "8584726b6881d780ee87ee373c749a214b6edd75cb47575fdd54a4071fa7aed1",
+  "notes": "• Mục mới \"Ổ C đầy - Chuyển Zalo\": báo đỏ khi ổ C sắp đầy, quét phần mềm/thư mục chiếm dung lượng.\n• Nút chuyển Zalo sang ổ D/E (giữ nguyên tin nhắn), có nút chuyển về ổ C.\n• Dọn rác nhanh, tắt ngủ đông, xóa Windows.old.",
   "mandatory": false
 }
