@@ -1,7 +1,7 @@
 {
-  "version": "1.5.0",
-  "url": "https://raw.githubusercontent.com/quangngaidesign-bit/tool2027/main/ban-phat-hanh/Tool2027-1.5.0.exe",
-  "sha256": "45126f239fa22506e484d47ad2dd9e07cc807dab8989cdb0a9b339def322a189",
-  "notes": "• Sửa Menu chuột phải kiểu Win 10 trên Win 11 bản mới (sau bản vá 11/2026).\n• Mới: Cài máy mới 1-Click (gói phần mềm + thiết lập Windows).\n• Mới: Sao lưu máy 1-Click (dữ liệu, Zalo, trình duyệt, WiFi, Driver) và khôi phục 1-Click.\n• Mới: Dọn ảnh/video cũ của Zalo, giữ nguyên tin nhắn.",
+  "version": "1.6.0",
+  "url": "https://raw.githubusercontent.com/quangngaidesign-bit/tool2027/main/ban-phat-hanh/Tool2027-1.6.0.exe",
+  "sha256": "0409692dabe06c7ff84e5d6431990babf350727b53f2796e2a831b24f8245bf6",
+  "notes": "• Mới: Tối ưu máy chậm (chấm điểm, tắt app tự chạy, tắt hiệu ứng, Hiệu năng cao).\n• Mới: Gọi hỗ trợ Phước Hưng (UltraViewer, Zalo, hotline, lối tắt cho khách).\n• Mới: Sửa mạng, DNS, lỗi LAN 0x80070035, Chế độ Gia đình.\n• Mới: Quản lý giờ dùng máy cho con, Lịch âm + widget màn hình.\n• Mới: Mẫu văn bản hành chính NĐ30 (tạo file Word).\n• Bộ gõ tiếng Việt Telex có sẵn trong Tool.\n• Gỡ 360 mạnh hơn, có gỡ bằng Safe Mode tự động.\n• Sửa: báo cập nhật nhanh hơn.",
   "mandatory": false
 }
